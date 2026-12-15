@@ -12,7 +12,8 @@ Terraform builds the whole network and the server from code. A Bash script insta
 
 ## Result
 
-![Webpage served by Nginx on EC2](screenshots/02-webpage.png)
+![Webpage served by Nginx on EC2](<img width="1902" height="962" alt="Screenshot 2026-12-16 022712" src="https://github.com/user-attachments/assets/2b364c82-15af-492d-8337-52b1907b0ac7" />
+)
 
 ```
 $ curl -I http://<public-ip>
